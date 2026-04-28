@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chakra Nature Changer</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            background-color: #212121;
+            color: #fff;
+            transition: all 0.4s ease;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+        }
+        h1 { margin-bottom: 30px; }
+        .canvas {
+            display: flex;
+            gap: 20px;
+        }
+        .button {
+            width: 100px;
+            height: 100px;
+            border: 3px solid #fff;
+            border-radius: 15px;
+            cursor: pointer;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+            transition: transform 0.2s;
+        }
+        .button:hover { transform: scale(1.05); }
+        #grey { background-color: grey; }
+        #white { background-color: white; }
+        #blue { background-color: blue; }
+        #yellow { background-color: yellow; }
+    </style>
+</head>
+<body>
+    <h1>Select Your Chakra Nature</h1>
+    <div class="canvas">
+        <span class="button" id="grey" title="Earth Style"></span>
+        <span class="button" id="white" title="Wind Style"></span>
+        <span class="button" id="blue" title="Water Style"></span>
+        <span class="button" id="yellow" title="Lightning Style"></span>
+    </div>
+
+   <script src="script.js"></script>
+</body>
+</html>

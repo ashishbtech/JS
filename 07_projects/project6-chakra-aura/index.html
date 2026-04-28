@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dynamic Chakra Aura</title>
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            background-color: #212121;
+            color: #fff;
+            font-family: Arial, sans-serif;
+            transition: background-color 0.2s ease;
+        }
+        h1 {
+            background: rgba(0, 0, 0, 0.7);
+            padding: 15px 30px;
+            border-radius: 10px;
+            margin-bottom: 40px;
+            border: 1px solid rgba(255,255,255,0.2);
+        }
+        .controls { display: flex; gap: 20px; }
+        button {
+            padding: 15px 30px;
+            font-size: 18px;
+            font-weight: bold;
+            color: #fff;
+            background-color: transparent;
+            border: 2px solid #fff;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all 0.3s;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        #start { background-color: rgba(46, 204, 113, 0.3); border-color: #2ecc71; }
+        #start:hover { background-color: #2ecc71; }
+        #stop { background-color: rgba(231, 76, 60, 0.3); border-color: #e74c3c; }
+        #stop:hover { background-color: #e74c3c; }
+    </style>
+</head>
+<body>
+    <h1>Dynamic Chakra Aura</h1>
+    <div class="controls">
+        <button id="start">Start Flow</button>
+        <button id="stop">Stop Flow</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

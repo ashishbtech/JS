@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM | Hidden Leaf</title>
+</head>
+<body style="background-color: #212121; color: #fff;">
+    <div class="squad">
+        <div class="shinobi">Naruto</div>
+        <div class="shinobi">Sasuke</div>
+        <div class="shinobi">Sakura</div>
+        <div class="shinobi">Kakashi</div>
+    </div>
+</body>
+<script>
+    const squad = document.querySelector('.squad')
+    // console.log(squad);
+    // console.log(squad.children);
+    // console.log(squad.children[1].innerHTML);
+
+    // for (let i = 0; i < squad.children.length; i++) {
+    //      console.log(squad.children[i].innerHTML);
+        
+    // }
+    squad.children[1].style.color = "orange"
+    // console.log(squad.firstElementChild);
+    // console.log(squad.lastElementChild);
+
+    const shinobiOne = document.querySelector('.shinobi')
+    // console.log(shinobiOne);
+    // console.log(shinobiOne.parentElement);
+    // console.log(shinobiOne.nextElementSibling);
+
+    console.log("NODES: ", squad.childNodes);
+</script>
+</html>

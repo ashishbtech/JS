@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hidden Leaf | DOM</title>
+</head>
+<body style="background-color: #212121; color: #fff;">
+    <ul class="jutsu">
+        <li>Rasengan</li>
+    </ul>
+</body>
+<script>
+    function addJutsu(jutsuName){
+        const li = document.createElement('li');
+        li.innerHTML = `${jutsuName}`
+        document.querySelector('.jutsu').appendChild(li)
+    }
+    addJutsu("Chidori")
+    addJutsu("Shadow Clone")
+
+    function addOptiJutsu(jutsuName){
+        const li = document.createElement('li');
+        li.appendChild(document.createTextNode(jutsuName))
+        document.querySelector('.jutsu').appendChild(li)
+    }
+    addOptiJutsu('Fireball Jutsu')
+
+    //Edit
+    const secondJutsu = document.querySelector("li:nth-child(2)")
+    console.log(secondJutsu);
+    //secondJutsu.innerHTML = "Water Dragon"
+    const newli = document.createElement('li')
+    newli.textContent = "Water Dragon"
+    secondJutsu.replaceWith(newli)
+
+    //edit
+    const firstJutsu = document.querySelector("li:first-child")
+    firstJutsu.outerHTML = '<li>Flying Raijin</li>'
+
+    //remove
+    const lastJutsu = document.querySelector('li:last-child')
+    lastJutsu.remove()
+
+
+</script>
+</html>

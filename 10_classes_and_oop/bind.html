@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ninja Academy</title>
+</head>
+<body>
+    <button>Cast Jutsu</button>
+</body>
+<script>
+    class NinjaAcademy {
+        constructor(){
+            this.library = "Ninjutsu"
+            this.server = "https://hiddenleaf:300"
+
+            //requirement
+            document
+                .querySelector('button')
+                .addEventListener('click', this.handleClick.bind(this))
+
+        }
+        handleClick(){
+            console.log("jutsu casted");
+            console.log(this.server);
+        }
+    }
+
+    const app = new NinjaAcademy()
+</script>
+</html>

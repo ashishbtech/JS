@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shinobi Power Index</title>
+    <style>
+        body {
+            background-color: #1a1a1a;
+            color: #e0e0e0;
+            font-family: 'Courier New', Courier, monospace;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+        .container {
+            background-color: #333;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 0 15px rgba(255, 140, 0, 0.3);
+            border: 1px solid #ff8c00;
+        }
+        h1 { color: #ff8c00; text-align: center; }
+        .input-group { margin-bottom: 20px; }
+        label { display: block; margin-bottom: 5px; font-weight: bold; }
+        input {
+            width: 100%;
+            padding: 10px;
+            border: none;
+            border-radius: 5px;
+            box-sizing: border-box;
+            background-color: #444;
+            color: #fff;
+        }
+        button {
+            width: 100%;
+            padding: 12px;
+            background-color: #ff8c00;
+            color: #fff;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+        button:hover { background-color: #e67e00; }
+        #results {
+            margin-top: 20px;
+            font-size: 20px;
+            text-align: center;
+            color: #00ff00;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Shinobi Power Index</h1>
+        <form>
+            <div class="input-group">
+                <label for="height">Chakra Level (1-1000)</label>
+                <input type="text" id="height" placeholder="Enter Chakra">
+            </div>
+            <div class="input-group">
+                <label for="weight">Physical Stamina (1-100)</label>
+                <input type="text" id="weight" placeholder="Enter Stamina">
+            </div>
+            <button type="submit">Analyze Power</button>
+            <div id="results"></div>
+        </form>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

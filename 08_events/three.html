@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Naruto and Javascript</h1>
+    <button id="start">Start Mission</button>
+    <button id="stop">Abort Mission</button>
+</body>
+<script>
+    const sayChakraLevel = function(str){
+        console.log(str, Date.now());
+    }
+
+    const missionIntervalId = setInterval(sayChakraLevel, 1000, "Dattebayo!")
+
+    clearInterval(missionIntervalId)
+</script>
+</html>
